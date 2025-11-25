@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+
+<html>
+
+<body>
+
+    <h2>Sorting and reversing numbers in Array.</h2>
+
+    <p>Click on the button to sort the array in ascending or descending order.</p>
+
+    <button onclick="ascending()">Ascending Order</button>
+
+    <button onclick="descending()">Descending Order</button>
+
+    <p id="result"></p>
+
+    <script>
+
+        var points = [1, 2, 4, 8, 16, 32, 6, 7];
+
+        document.getElementById("result").innerHTML = points;
+
+        function ascending() {
+
+            points.sort(function (a, b) { return a - b });
+
+            document.getElementById("result").innerHTML = points;
+
+        }
+
+        function descending() {
+
+            points.sort(function (a, b) { return b - a });
+
+            document.getElementById("result").innerHTML = points;
+
+        }
+
+    </script>
+
+</body>
+
+</html>
